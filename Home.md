@@ -12,7 +12,7 @@ Olá,
 
 Este é o repositório para o projeto AKAN, em sua versão Android, seja bem-vindo a colaborar com ele!
 
-Existem duas versões de idiomas (inglês e português) para a wiki, basta acessar a barra lateral para encontrar a versão desejada.
+Existem duas versões de idiomas ([inglês][english_version] e [português][portuguese_version]) para a wiki, basta acessar a barra lateral para encontrar a versão desejada.
 
 <!-- Links -->
 [english_version]: https://github.com/VisualizeMobile/AKANAndroid/wiki/1.-AkanAndroid,-Wiki-Version-English
